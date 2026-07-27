@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  --ink: #0b1214;
+  --ink-mid: #121c1f;
+  --ink-soft: #1a2629;
+  --petrol: #146b72;
+  --petrol-light: #3d9aa1;
+  --paper: #f4f6f5;
+  --slate: #8a9a9d;
+  --slate-dim: #566367;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-ink-mid: var(--ink-mid);
+  --color-ink-soft: var(--ink-soft);
+  --color-petrol: var(--petrol);
+  --color-petrol-light: var(--petrol-light);
+  --color-paper: var(--paper);
+  --color-slate: var(--slate);
+  --color-slate-dim: var(--slate-dim);
+
+  --font-heading: var(--font-space-grotesk);
+  --font-body: var(--font-inter);
+  --font-technical: var(--font-jetbrains-mono);
+}
+
+body {
+  background: var(--ink);
+  color: var(--paper);
+}
